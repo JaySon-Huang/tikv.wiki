@@ -6,3 +6,4 @@
 * [三篇文章了解 TiDB 技术内幕——说存储](https://zhuanlan.zhihu.com/p/26967545)
 * [三篇文章了解 TiDB 技术内幕——说计算](https://zhuanlan.zhihu.com/p/27108657)
 * [三篇文章了解 TiDB 技术内幕——谈调度](https://zhuanlan.zhihu.com/p/27275483)
+* [基于 Tile 连接 Row-Store 和 Column-Store](https://zhuanlan.zhihu.com/p/26984248)
